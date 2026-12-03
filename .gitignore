@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.sqlite
+*.fit
+*.tcx
+*.gpx
+*.csv
+*.xml
+*.zip
+*_garmin_*/
+archive/
+health_csv/
+fitbit_import/
+wellness/
+fit/
+tcx/
