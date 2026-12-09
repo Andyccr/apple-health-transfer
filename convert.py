@@ -99,19 +99,26 @@ def run(src,out):
     out.mkdir(parents=True,exist_ok=False); (out/'fit').mkdir(); (out/'tcx').mkdir(); (out/'archive').mkdir()
     shutil.copytree(xml.parent,out/'archive'/'original')
     db=sqlite3.connect(out/'archive'/'health.sqlite'); db.execute('create table records(type text, start real, end real, source text, value text, unit text, xml text)'); workouts=[]; issues=[]
-    root=None
+    # Keep nested XML intact until its top-level owner has been processed.
+    # Record elements can occur inside Correlation and other containers.
+    stack=[]
     for event,e in E.iterparse(xml,events=('start','end')):
-        if root is None: root=e
-        if event!='end': continue
+        if event=='start':
+            stack.append(e)
+            continue
         k=tag(e)
         if k=='Record':
             a=e.attrib
             try: db.execute('insert into records values(?,?,?,?,?,?,?)',(a.get('type'),ts(a['startDate']),ts(a['endDate']),a.get('sourceName'),a.get('value'),a.get('unit'),E.tostring(e,encoding='unicode')))
             except (ValueError,KeyError) as ex: issues.append(str(ex))
-            root.remove(e)
-        elif k=='Workout': workouts.append(E.fromstring(E.tostring(e))); root.remove(e)
-        elif k in ('ActivitySummary','ClinicalRecord','Correlation','Audiogram','VisionPrescription'): 
-            if e in root: root.remove(e)
+        elif k=='Workout':
+            workouts.append(E.fromstring(E.tostring(e)))
+        # Only detach completed direct children of HealthData. This bounds
+        # parser memory without deleting metadata from enclosing elements.
+        if len(stack)==2:
+            stack[-2].remove(e)
+            e.clear()
+        stack.pop()
     db.execute('create index rec_idx on records(type,start)'); db.commit()
     with (out/'archive'/'records.csv').open('w',newline='',encoding='utf-8-sig') as f:
         w=csv.writer(f); w.writerow(['type','start_utc','end_utc','source','value','unit']); w.writerows((k,iso(s),iso(t),a,v,u) for k,s,t,a,v,u in db.execute('select type,start,end,source,value,unit from records'))
