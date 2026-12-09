@@ -1,4 +1,4 @@
-# Apple Health Transfer · v4.0.0
+# Apple Health Transfer · v4.0.1
 
 Convert Apple Health exports locally into workout FIT and TCX files, Fitbit-style daily CSVs, experimental wellness files, and a searchable health archive.
 
@@ -14,7 +14,7 @@ Install Python 3.10+ (include Tkinter for graphical selection). No pip dependenc
 
 ### 2. Run the converter
 
-Extract `apple-health-transfer-v4.0.0.zip` and open the folder containing `convert.py`. On Windows, double-click `run.bat` and select the Apple ZIP. Cancel the file picker to select an extracted export folder. For terminal use, open PowerShell or Terminal in the tool folder and run the matching command below. Replace the input and output paths with your own, keeping the quotes for paths with spaces.
+Extract `apple-health-transfer-v4.0.1.zip` and open the folder containing `convert.py`. On Windows, double-click `run.bat` and select the Apple ZIP. Cancel the file picker to select an extracted export folder. For terminal use, open PowerShell or Terminal in the tool folder and run the matching command below. Replace the input and output paths with your own, keeping the quotes for paths with spaces.
 
 ```powershell
 python convert.py "C:\Health Data\export.zip" "C:\Health Data\garmin-v4"
@@ -55,7 +55,7 @@ If Python is missing, check `python --version` on Windows or `python3 --version`
 
 ### 2. 运行转换工具
 
-解压 `apple-health-transfer-v4.0.0.zip`，进入含 `convert.py` 的文件夹。Windows 可双击 `run.bat` 并选苹果健康导出的 ZIP。取消文件选择可改选已解压的导出文件夹。也可以在工具目录打开 PowerShell 或终端，按系统运行下面的命令。把示例路径换成实际路径，路径含空格时保留引号。
+解压 `apple-health-transfer-v4.0.1.zip`，进入含 `convert.py` 的文件夹。Windows 可双击 `run.bat` 并选苹果健康导出的 ZIP。取消文件选择可改选已解压的导出文件夹。也可以在工具目录打开 PowerShell 或终端，按系统运行下面的命令。把示例路径换成实际路径，路径含空格时保留引号。
 
 ```powershell
 python convert.py "C:\Health Data\export.zip" "C:\Health Data\garmin-v4"
@@ -96,7 +96,7 @@ Installez Python 3.10 ou supérieur, avec Tkinter pour les dialogues graphiques.
 
 ### 2. Lancer la conversion
 
-Décompressez `apple-health-transfer-v4.0.0.zip` et ouvrez le dossier contenant `convert.py`. Sous Windows, double-cliquez sur `run.bat` et choisissez le ZIP Apple. Annulez la sélection du fichier pour choisir un dossier déjà extrait. Pour utiliser la ligne de commande, ouvrez PowerShell ou le terminal dans le dossier de l’outil et adaptez les chemins ci-dessous. Gardez les guillemets si un chemin contient des espaces.
+Décompressez `apple-health-transfer-v4.0.1.zip` et ouvrez le dossier contenant `convert.py`. Sous Windows, double-cliquez sur `run.bat` et choisissez le ZIP Apple. Annulez la sélection du fichier pour choisir un dossier déjà extrait. Pour utiliser la ligne de commande, ouvrez PowerShell ou le terminal dans le dossier de l’outil et adaptez les chemins ci-dessous. Gardez les guillemets si un chemin contient des espaces.
 
 ```powershell
 python convert.py "C:\Health Data\export.zip" "C:\Health Data\garmin-v4"
@@ -137,7 +137,7 @@ Installa Python 3.10 o successivo, con Tkinter per le finestre grafiche. Nessuna
 
 ### 2. Avviare la conversione
 
-Estrai `apple-health-transfer-v4.0.0.zip` e apri la cartella che contiene `convert.py`. Su Windows fai doppio clic su `run.bat` e scegli lo ZIP di Apple Salute. Annulla la scelta del file per selezionare una cartella già estratta. Per la riga di comando, apri PowerShell o il terminale nella cartella dello strumento e sostituisci i percorsi di esempio. Mantieni le virgolette se ci sono spazi.
+Estrai `apple-health-transfer-v4.0.1.zip` e apri la cartella che contiene `convert.py`. Su Windows fai doppio clic su `run.bat` e scegli lo ZIP di Apple Salute. Annulla la scelta del file per selezionare una cartella già estratta. Per la riga di comando, apri PowerShell o il terminale nella cartella dello strumento e sostituisci i percorsi di esempio. Mantieni le virgolette se ci sono spazi.
 
 ```powershell
 python convert.py "C:\Health Data\export.zip" "C:\Health Data\garmin-v4"
@@ -178,7 +178,7 @@ Instala Python 3.10 o posterior, con Tkinter para los diálogos. No requiere dep
 
 ### 2. Ejecutar la conversión
 
-Extrae `apple-health-transfer-v4.0.0.zip` y abre la carpeta que contiene `convert.py`. En Windows, haz doble clic en `run.bat` y selecciona el ZIP de Apple. Cancela el selector de archivos para elegir una carpeta ya extraída. Para usar comandos, abre PowerShell o la terminal en la carpeta de la herramienta y cambia las rutas de ejemplo. Conserva las comillas en rutas con espacios.
+Extrae `apple-health-transfer-v4.0.1.zip` y abre la carpeta que contiene `convert.py`. En Windows, haz doble clic en `run.bat` y selecciona el ZIP de Apple. Cancela el selector de archivos para elegir una carpeta ya extraída. Para usar comandos, abre PowerShell o la terminal en la carpeta de la herramienta y cambia las rutas de ejemplo. Conserva las comillas en rutas con espacios.
 
 ```powershell
 python convert.py "C:\Health Data\export.zip" "C:\Health Data\garmin-v4"
@@ -219,7 +219,7 @@ Installiere Python ab 3.10 mit Tkinter für grafische Dialoge. Keine pip-Abhäng
 
 ### 2. Konvertierung starten
 
-Entpacke `apple-health-transfer-v4.0.0.zip` und öffne den Ordner mit `convert.py`. Unter Windows öffnest du `run.bat` per Doppelklick und wählst die Apple-ZIP. Brich die Dateiauswahl ab, um einen entpackten Ordner auszuwählen. Für die Befehlszeile öffnest du PowerShell oder das Terminal im Programmordner und ersetzt die Beispielpfade. Behalte die Anführungszeichen bei Leerzeichen im Pfad.
+Entpacke `apple-health-transfer-v4.0.1.zip` und öffne den Ordner mit `convert.py`. Unter Windows öffnest du `run.bat` per Doppelklick und wählst die Apple-ZIP. Brich die Dateiauswahl ab, um einen entpackten Ordner auszuwählen. Für die Befehlszeile öffnest du PowerShell oder das Terminal im Programmordner und ersetzt die Beispielpfade. Behalte die Anführungszeichen bei Leerzeichen im Pfad.
 
 ```powershell
 python convert.py "C:\Health Data\export.zip" "C:\Health Data\garmin-v4"
@@ -260,7 +260,7 @@ Python 3.10 以上をインストールします。GUI には Tkinter が必要�
 
 ### 2. 変換を実行する
 
-`apple-health-transfer-v4.0.0.zip` を展開し、`convert.py` のあるフォルダーを開きます。Windows では `run.bat` をダブルクリックし、Apple の ZIP を選択します。ファイル選択をキャンセルすると展開済みフォルダーを指定できます。コマンドを使う場合は、ツールのフォルダーで PowerShell またはターミナルを開き、例のパスを置き換えます。空白を含むパスは引用符で囲みます。
+`apple-health-transfer-v4.0.1.zip` を展開し、`convert.py` のあるフォルダーを開きます。Windows では `run.bat` をダブルクリックし、Apple の ZIP を選択します。ファイル選択をキャンセルすると展開済みフォルダーを指定できます。コマンドを使う場合は、ツールのフォルダーで PowerShell またはターミナルを開き、例のパスを置き換えます。空白を含むパスは引用符で囲みます。
 
 ```powershell
 python convert.py "C:\Health Data\export.zip" "C:\Health Data\garmin-v4"
@@ -301,7 +301,7 @@ python3 health_csv.py "garmin-v4/archive/health.sqlite" "health-csv-rerun"
 
 ### 2. Запустить конвертацию
 
-Распакуйте `apple-health-transfer-v4.0.0.zip` и откройте папку с `convert.py`. В Windows запустите `run.bat` двойным щелчком и выберите архив Apple. Отмените выбор файла, чтобы указать распакованную папку. Для работы через командную строку откройте PowerShell или терминал в папке программы и укажите свои пути. Сохраните кавычки, если в путях есть пробелы.
+Распакуйте `apple-health-transfer-v4.0.1.zip` и откройте папку с `convert.py`. В Windows запустите `run.bat` двойным щелчком и выберите архив Apple. Отмените выбор файла, чтобы указать распакованную папку. Для работы через командную строку откройте PowerShell или терминал в папке программы и укажите свои пути. Сохраните кавычки, если в путях есть пробелы.
 
 ```powershell
 python convert.py "C:\Health Data\export.zip" "C:\Health Data\garmin-v4"
